@@ -1,0 +1,18 @@
+{
+  "timestamp_local": "2026-05-13 20:56:44",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "device_requested_or_used": "cuda",
+  "sample_size": 500,
+  "split": "validation",
+  "seed": 42,
+  "batch_size": 1,
+  "torch": "2.12.0+cu126",
+  "torch_cuda_runtime": "12.6",
+  "cuda_available": true,
+  "cuda_device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "cuda_total_memory_gb": 8.0,
+  "elapsed_seconds": 823.23,
+  "factuality_metric_name": "factuality_proxy_score",
+  "factuality_error": "SummaC initialized but failed during scoring: transformers.tokenization_utils_fast.PreTrainedTokenizerFast._batch_encode_plus() got multiple values for keyword argument 'truncation_strategy'"
+}

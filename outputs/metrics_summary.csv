@@ -1,0 +1,3 @@
+model,avg_rouge1,avg_rouge2,avg_rougeL,avg_tfidf_cosine,avg_factuality_score,factuality_metric_name,avg_entity_hallucination_rate
+bart,0.4469,0.2188,0.3671,0.1934,0.3611,factuality_proxy_score,0.4712
+pegasus,0.4681,0.242,0.3922,0.1804,0.3526,factuality_proxy_score,0.4752

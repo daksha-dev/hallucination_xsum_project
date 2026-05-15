@@ -1,0 +1,1001 @@
+sample_id,model,summary_entity_count,unsupported_entity_count,entity_hallucination_rate,unsupported_entities
+0,bart,1,1,1.0,modernday
+0,pegasus,2,2,1.0,modernday; rhondda cynon taff
+1,bart,3,1,0.3333333333333333,the scottish championship
+1,pegasus,2,1,0.5,the scottish championships
+2,bart,4,3,0.75,20 years ago; florida; jacksonville
+2,pegasus,4,2,0.5,florida; jacksonville
+3,bart,0,0,0.0,
+3,pegasus,0,0,0.0,
+4,bart,7,5,0.7142857142857143,josh magennis; liam boyce; michael oneill; saturday; world cup
+4,pegasus,7,5,0.7142857142857143,josh boyce; liam boyce; michael oneill; saturday; world cup
+5,bart,0,0,0.0,
+5,pegasus,1,1,1.0,pembrokeshire
+6,bart,3,2,0.6666666666666666,susan deacon; the institute of directors
+6,pegasus,4,2,0.5,susan deacon; the institute of directors
+7,bart,4,1,0.25,donald trump
+7,pegasus,4,1,0.25,donald trump
+8,bart,4,0,0.0,
+8,pegasus,3,0,0.0,
+9,bart,2,2,1.0,devon; grade ii
+9,pegasus,1,1,1.0,devon
+10,bart,2,1,0.5,the consumer electronics show
+10,pegasus,3,3,1.0,las vegas; the consumer electronics show; usa
+11,bart,1,1,1.0,lincolnshire police
+11,pegasus,2,2,1.0,lincoln; lincolnshires
+12,bart,3,2,0.6666666666666666,marina bay; the middle of
+12,pegasus,2,0,0.0,
+13,bart,4,4,1.0,more than two years; riek machar; salva kiir; south sudans
+13,pegasus,4,4,1.0,more than five months; riek machar; salva kiir; south sudans
+14,bart,1,1,1.0,the house of commons
+14,pegasus,0,0,0.0,
+15,bart,2,1,0.5,dermot oleary
+15,pegasus,4,2,0.5,dermot oleary; the end of the year
+16,bart,1,1,1.0,northern ireland
+16,pegasus,0,0,0.0,
+17,bart,2,1,0.5,english defence league
+17,pegasus,2,1,0.5,the english defence league
+18,bart,2,1,0.5,glasgow
+18,pegasus,2,1,0.5,aberdeen
+19,bart,3,0,0.0,
+19,pegasus,3,0,0.0,
+20,bart,1,1,1.0,the isle of man
+20,pegasus,1,1,1.0,the isle of man
+21,bart,2,1,0.5,diane abbott
+21,pegasus,1,1,1.0,diane abbott
+22,bart,3,2,0.6666666666666666,northampton saints; premiership
+22,pegasus,3,2,0.6666666666666666,northampton saints; premiership
+23,bart,1,1,1.0,aberdeen airport
+23,pegasus,1,1,1.0,aberdeen international airport
+24,bart,2,0,0.0,
+24,pegasus,2,1,0.5,bradford media museum
+25,bart,3,0,0.0,
+25,pegasus,2,0,0.0,
+26,bart,2,1,0.5,every year
+26,pegasus,1,0,0.0,
+27,bart,4,1,0.25,the past three years
+27,pegasus,2,1,0.5,the past three years
+28,bart,2,0,0.0,
+28,pegasus,2,0,0.0,
+29,bart,1,1,1.0,american
+29,pegasus,3,3,1.0,american; texas; the dean  deluca invitational
+30,bart,5,1,0.2,state
+30,pegasus,5,1,0.2,state
+31,bart,5,0,0.0,
+31,pegasus,3,0,0.0,
+32,bart,2,2,1.0,ftse; reckitt benckiser
+32,pegasus,2,2,1.0,london; nestle
+33,bart,3,1,0.3333333333333333,tunisia
+33,pegasus,3,3,1.0,birmingham park; british; tunisia
+34,bart,2,1,0.5,leicester city
+34,pegasus,4,2,0.5,leicester city; their first season
+35,bart,1,0,0.0,
+35,pegasus,1,0,0.0,
+36,bart,2,1,0.5,us
+36,pegasus,1,0,0.0,
+37,bart,4,2,0.5,barack obama; european union
+37,pegasus,5,1,0.2,barack obama
+38,bart,2,1,0.5,rhondda cynon taff
+38,pegasus,2,1,0.5,rhondda cynon taff
+39,bart,2,2,1.0,aston villa; steve fox
+39,pegasus,2,2,1.0,aston villa; keith fox
+40,bart,3,2,0.6666666666666666,bbc; british
+40,pegasus,3,2,0.6666666666666666,british; ian humphrey
+41,bart,2,1,0.5,the us department of justice
+41,pegasus,2,1,0.5,the us department of justice
+42,bart,1,0,0.0,
+42,pegasus,1,0,0.0,
+43,bart,1,0,0.0,
+43,pegasus,1,0,0.0,
+44,bart,2,2,1.0,john mcenroe; serena williams
+44,pegasus,2,2,1.0,john mcenroe; serena williams
+45,bart,1,1,1.0,london
+45,pegasus,1,1,1.0,london
+46,bart,4,0,0.0,
+46,pegasus,3,0,0.0,
+47,bart,2,2,1.0,devon; the start of winter
+47,pegasus,2,2,1.0,borders; scottish
+48,bart,3,2,0.6666666666666666,neil taylor; swansea city
+48,pegasus,3,2,0.6666666666666666,neil taylor; swansea city
+49,bart,4,2,0.5,jasper johns; the american museum directors association
+49,pegasus,5,2,0.4,gustave bellows men of the docks; the american art museum directors association
+50,bart,3,3,1.0,bristol city; lee johnson; norwich
+50,pegasus,3,3,1.0,bristol city; lee johnson; middlesbrough
+51,bart,1,1,1.0,anglesey
+51,pegasus,1,1,1.0,ceredigion
+52,bart,4,0,0.0,
+52,pegasus,5,1,0.2,the estadio castelao
+53,bart,1,1,1.0,atlantic
+53,pegasus,1,1,1.0,atlantic
+54,bart,0,0,0.0,
+54,pegasus,0,0,0.0,
+55,bart,2,1,0.5,zimbabwean
+55,pegasus,2,0,0.0,
+56,bart,2,2,1.0,gal gadots; years
+56,pegasus,0,0,0.0,
+57,bart,1,1,1.0,cesc fabregas
+57,pegasus,2,1,0.5,yeovil towns
+58,bart,2,1,0.5,glasgow
+58,pegasus,1,0,0.0,
+59,bart,2,0,0.0,
+59,pegasus,2,0,0.0,
+60,bart,3,2,0.6666666666666666,bbc radio 1; ed stewart
+60,pegasus,3,1,0.3333333333333333,ed stewart
+61,bart,5,2,0.4,the office for national statistics; three years
+61,pegasus,5,2,0.4,the office for national statistics; the previous month
+62,bart,3,1,0.3333333333333333,exnews of the world
+62,pegasus,2,0,0.0,
+63,bart,3,0,0.0,
+63,pegasus,3,1,0.3333333333333333,jk rowlings
+64,bart,1,1,1.0,the season
+64,pegasus,1,1,1.0,scottish
+65,bart,1,1,1.0,the scottish professional football league
+65,pegasus,1,1,1.0,the scottish professional football league
+66,bart,0,0,0.0,
+66,pegasus,0,0,0.0,
+67,bart,3,3,1.0,70yearold; kent; m25
+67,pegasus,2,2,1.0,72yearold; maidstone
+68,bart,2,1,0.5,the republic of irelands
+68,pegasus,2,0,0.0,
+69,bart,3,1,0.3333333333333333,tomas berdych
+69,pegasus,4,2,0.5,19th; tomas berdych
+70,bart,3,1,0.3333333333333333,championship
+70,pegasus,4,1,0.25,county championship
+71,bart,1,0,0.0,
+71,pegasus,0,0,0.0,
+72,bart,1,1,1.0,denbighshire
+72,pegasus,1,1,1.0,denbighshire
+73,bart,2,2,1.0,charlotte dujardin; rio 2016
+73,pegasus,5,2,0.4,charlotte dujardin; the 2016 games
+74,bart,2,0,0.0,
+74,pegasus,2,0,0.0,
+75,bart,4,1,0.25,michel platini
+75,pegasus,4,3,0.75,bbc; michel platini; suspended uefa
+76,bart,1,1,1.0,bbc
+76,pegasus,0,0,0.0,
+77,bart,2,1,0.5,south africas
+77,pegasus,2,1,0.5,south africas
+78,bart,2,1,0.5,the 5th century bc
+78,pegasus,2,1,0.5,more than 3500 years
+79,bart,2,0,0.0,
+79,pegasus,2,0,0.0,
+80,bart,3,0,0.0,
+80,pegasus,3,0,0.0,
+81,bart,0,0,0.0,
+81,pegasus,0,0,0.0,
+82,bart,4,4,1.0,championship; huddersfield; martin cranie; oneyear
+82,pegasus,3,3,1.0,championship; huddersfield; martin cranie
+83,bart,1,1,1.0,us
+83,pegasus,1,1,1.0,us
+84,bart,3,2,0.6666666666666666,dublin; scarlets
+84,pegasus,1,1,1.0,scarlets
+85,bart,4,2,0.5,ligue 1; paris stgermain
+85,pegasus,4,2,0.5,ligue 1; paris stgermain
+86,bart,3,2,0.6666666666666666,indian; narendra modis
+86,pegasus,3,2,0.6666666666666666,indian; narendra modi
+87,bart,3,0,0.0,
+87,pegasus,3,0,0.0,
+88,bart,4,0,0.0,
+88,pegasus,1,1,1.0,kenya
+89,bart,0,0,0.0,
+89,pegasus,2,1,0.5,england
+90,bart,3,2,0.6666666666666666,callum hawkins; great britains
+90,pegasus,5,5,1.0,callum hawkins; great britain; london; scotland; the 2017 world half marathon championships
+91,bart,3,1,0.3333333333333333,metropolitan police
+91,pegasus,3,1,0.3333333333333333,the metropolitan police
+92,bart,3,2,0.6666666666666666,anna wolecki black; saturday
+92,pegasus,4,3,0.75,airdrieonians; jayne wolecki black; saturday
+93,bart,1,1,1.0,the czech republic
+93,pegasus,2,1,0.5,the czech republic
+94,bart,1,0,0.0,
+94,pegasus,1,0,0.0,
+95,bart,1,1,1.0,birmingham
+95,pegasus,1,1,1.0,london
+96,bart,3,1,0.3333333333333333,the us episcopal church
+96,pegasus,4,3,0.75,african; farai sevenzo; the us episcopal church
+97,bart,3,3,1.0,celtic; pedro caixinha; rangers
+97,pegasus,4,4,1.0,celtic; pedro caixinha; rangers; sunday
+98,bart,1,0,0.0,
+98,pegasus,1,0,0.0,
+99,bart,5,0,0.0,
+99,pegasus,4,2,0.5,next year; the channel islands
+100,bart,1,0,0.0,
+100,pegasus,1,0,0.0,
+101,bart,4,0,0.0,
+101,pegasus,3,0,0.0,
+102,bart,1,1,1.0,a popular spring
+102,pegasus,1,1,1.0,annual
+103,bart,3,3,1.0,england; kevin lenagan; the football league
+103,pegasus,2,1,0.5,ian lenagan
+104,bart,1,1,1.0,the past year
+104,pegasus,1,1,1.0,recent months
+105,bart,1,1,1.0,england
+105,pegasus,1,1,1.0,england
+106,bart,2,0,0.0,
+106,pegasus,1,0,0.0,
+107,bart,1,1,1.0,youview tv
+107,pegasus,2,1,0.5,uk
+108,bart,1,1,1.0,london
+108,pegasus,1,1,1.0,finsbury park tube
+109,bart,2,1,0.5,birmingham
+109,pegasus,1,0,0.0,
+110,bart,0,0,0.0,
+110,pegasus,0,0,0.0,
+111,bart,4,3,0.75,john key; malcolm turnbull; new zealands
+111,pegasus,5,2,0.4,john key; tony abbott
+112,bart,0,0,0.0,
+112,pegasus,2,0,0.0,
+113,bart,1,1,1.0,afghanistan
+113,pegasus,1,1,1.0,afghanistan
+114,bart,1,0,0.0,
+114,pegasus,1,1,1.0,europe
+115,bart,1,0,0.0,
+115,pegasus,1,1,1.0,more than a century ago
+116,bart,2,0,0.0,
+116,pegasus,0,0,0.0,
+117,bart,2,1,0.5,portsmouth
+117,pegasus,1,1,1.0,portsmouth
+118,bart,1,0,0.0,
+118,pegasus,2,0,0.0,
+119,bart,0,0,0.0,
+119,pegasus,0,0,0.0,
+120,bart,2,2,1.0,prof david toope; the university of cambridge
+120,pegasus,2,2,1.0,cambridge university; peter toope
+121,bart,2,0,0.0,
+121,pegasus,2,0,0.0,
+122,bart,4,2,0.5,the curtis cup; the united states
+122,pegasus,4,2,0.5,the curtis cup; the united states
+123,bart,2,1,0.5,warren gatland
+123,pegasus,3,2,0.6666666666666666,adam jones; warren gatland
+124,bart,0,0,0.0,
+124,pegasus,1,1,1.0,ceredigion
+125,bart,1,1,1.0,surrey
+125,pegasus,1,1,1.0,surrey
+126,bart,0,0,0.0,
+126,pegasus,0,0,0.0,
+127,bart,3,2,0.6666666666666666,mickey harte; next year
+127,pegasus,2,1,0.5,mickey harte
+128,bart,4,3,0.75,channel; france; iraq
+128,pegasus,3,2,0.6666666666666666,france; uk
+129,bart,1,1,1.0,the university of edinburgh
+129,pegasus,2,1,0.5,the university of edinburgh
+130,bart,4,4,1.0,five years; radio 2 festival; shania twain; year
+130,pegasus,5,5,1.0,bbc radio 2 festival; canadian; hyde park; shania twain; year
+131,bart,4,1,0.25,the past few weeks
+131,pegasus,3,0,0.0,
+132,bart,3,1,0.3333333333333333,last month
+132,pegasus,3,0,0.0,
+133,bart,0,0,0.0,
+133,pegasus,0,0,0.0,
+134,bart,3,1,0.3333333333333333,the football league
+134,pegasus,3,1,0.3333333333333333,the football league
+135,bart,2,2,1.0,two years; tyson crawford
+135,pegasus,2,2,1.0,shawn crawford; two years
+136,bart,3,1,0.3333333333333333,this year
+136,pegasus,1,0,0.0,
+137,bart,3,2,0.6666666666666666,london; wednesday
+137,pegasus,2,2,1.0,london; wednesday
+138,bart,4,3,0.75,alan shearer; magpies; the premier league
+138,pegasus,4,3,0.75,alan shearer; magpies; premier league
+139,bart,3,2,0.6666666666666666,last season; the national league
+139,pegasus,3,2,0.6666666666666666,recent years; the national league
+140,bart,5,3,0.6,aljaz bedene; american; sam querrey
+140,pegasus,5,3,0.6,aljaz bedene; american; sam querrey
+141,bart,1,0,0.0,
+141,pegasus,1,0,0.0,
+142,bart,6,6,1.0,american; bill haas; charl schwartzel; pga tour; south africas; the phoenix open
+142,pegasus,5,4,0.8,american; bill haas; charl schwartzel; south africas
+143,bart,1,1,1.0,the metropolitan police
+143,pegasus,0,0,0.0,
+144,bart,3,2,0.6666666666666666,1 december; the un security council
+144,pegasus,5,4,0.8,22 january; hnc; saturday; the high negotiations committee
+145,bart,3,3,1.0,european tour; keith pelley; the united states
+145,pegasus,3,3,1.0,european tour; keith pelley; the united states
+146,bart,3,0,0.0,
+146,pegasus,4,0,0.0,
+147,bart,3,2,0.6666666666666666,asamoah gyan; season
+147,pegasus,4,3,0.75,german; season; yakou raman
+148,bart,4,1,0.25,philip hammond
+148,pegasus,4,2,0.5,bbc; philip hammond
+149,bart,2,2,1.0,mike morris; the age of 69
+149,pegasus,2,2,1.0,mike morris; the age of 67
+150,bart,2,2,1.0,23yearold; london
+150,pegasus,1,1,1.0,london
+151,bart,1,1,1.0,pg wodehouses jeeves
+151,pegasus,3,1,0.3333333333333333,wodehouse
+152,bart,2,1,0.5,four months
+152,pegasus,1,0,0.0,
+153,bart,1,1,1.0,south african
+153,pegasus,1,0,0.0,
+154,bart,4,2,0.5,jamie roberts; warren gatland
+154,pegasus,4,2,0.5,jamie roberts; warren gatland
+155,bart,0,0,0.0,
+155,pegasus,0,0,0.0,
+156,bart,2,2,1.0,a week; norwich
+156,pegasus,1,1,1.0,norwich
+157,bart,1,1,1.0,the isle of wight
+157,pegasus,1,1,1.0,the isle of wight
+158,bart,1,0,0.0,
+158,pegasus,2,2,1.0,a few years; leap motions
+159,bart,0,0,0.0,
+159,pegasus,0,0,0.0,
+160,bart,4,1,0.25,sam simmonds
+160,pegasus,3,1,0.3333333333333333,joe simmonds
+161,bart,0,0,0.0,
+161,pegasus,0,0,0.0,
+162,bart,1,1,1.0,mark hollingsworth
+162,pegasus,4,2,0.5,philip hollingsworth; team gb
+163,bart,2,1,0.5,david attenborough
+163,pegasus,2,1,0.5,david attenborough
+164,bart,2,1,0.5,norwich
+164,pegasus,1,1,1.0,norwich
+165,bart,1,0,0.0,
+165,pegasus,1,1,1.0,anisa telwars
+166,bart,1,1,1.0,england
+166,pegasus,2,1,0.5,england
+167,bart,1,1,1.0,hampshire
+167,pegasus,1,1,1.0,hampshire
+168,bart,1,1,1.0,threeyearold
+168,pegasus,2,2,1.0,fouryearold; tributes
+169,bart,5,4,0.8,james may; jeremy clarkson; richard hammond; the grand tour
+169,pegasus,5,4,0.8,james may; jeremy clarkson; richard hammond; the grand tour
+170,bart,2,2,1.0,derby; the city council
+170,pegasus,2,2,1.0,derby; last year
+171,bart,2,1,0.5,seven years
+171,pegasus,2,1,0.5,seven years
+172,bart,2,2,1.0,oxford; the end of the month
+172,pegasus,2,1,0.5,oxford
+173,bart,0,0,0.0,
+173,pegasus,1,1,1.0,three days
+174,bart,1,0,0.0,
+174,pegasus,6,0,0.0,
+175,bart,4,0,0.0,
+175,pegasus,4,0,0.0,
+176,bart,5,5,1.0,england; headingley; next months; oneday; samit patel
+176,pegasus,6,5,0.8333333333333334,ben foakes; jersey; jersey v guernsey; next months; oneday
+177,bart,0,0,0.0,
+177,pegasus,0,0,0.0,
+178,bart,3,0,0.0,
+178,pegasus,4,3,0.75,friday; lille; slovakia
+179,bart,1,1,1.0,powys
+179,pegasus,1,1,1.0,powys
+180,bart,2,1,0.5,nicolas maduro
+180,pegasus,2,1,0.5,nicolas maduro
+181,bart,0,0,0.0,
+181,pegasus,0,0,0.0,
+182,bart,4,1,0.25,leigh halfpenny
+182,pegasus,2,1,0.5,leigh halfpenny
+183,bart,3,1,0.3333333333333333,barry kavanagh
+183,pegasus,2,1,0.5,john kavanagh
+184,bart,3,2,0.6666666666666666,march 2011; united nations
+184,pegasus,3,2,0.6666666666666666,the middle east; un
+185,bart,1,0,0.0,
+185,pegasus,0,0,0.0,
+186,bart,2,1,0.5,cilla black
+186,pegasus,3,2,0.6666666666666666,cilla black; friday
+187,bart,1,1,1.0,the world health organization who
+187,pegasus,1,1,1.0,the world health organization who
+188,bart,3,0,0.0,
+188,pegasus,3,0,0.0,
+189,bart,1,0,0.0,
+189,pegasus,1,0,0.0,
+190,bart,0,0,0.0,
+190,pegasus,2,1,0.5,centuries
+191,bart,1,1,1.0,west lothian
+191,pegasus,1,1,1.0,west lothian
+192,bart,2,0,0.0,
+192,pegasus,1,0,0.0,
+193,bart,1,1,1.0,widnes vikings
+193,pegasus,1,1,1.0,widnes vikings
+194,bart,3,2,0.6666666666666666,saudi; yemeni
+194,pegasus,3,2,0.6666666666666666,saudi; yemeni
+195,bart,2,1,0.5,jeremy corbyn
+195,pegasus,2,1,0.5,jeremy corbyn
+196,bart,1,0,0.0,
+196,pegasus,1,1,1.0,mike riley
+197,bart,2,1,0.5,walter zenga
+197,pegasus,2,2,1.0,three months; walter zenga
+198,bart,0,0,0.0,
+198,pegasus,0,0,0.0,
+199,bart,2,0,0.0,
+199,pegasus,3,1,0.3333333333333333,american
+200,bart,2,1,0.5,tarcisio de abreu lacerda
+200,pegasus,3,2,0.6666666666666666,more than 100 years; tarcisio de abreu
+201,bart,4,0,0.0,
+201,pegasus,4,1,0.25,the same month last year
+202,bart,1,0,0.0,
+202,pegasus,2,1,0.5,nobel prize
+203,bart,3,1,0.3333333333333333,south carolina
+203,pegasus,2,2,1.0,michelle obama; west virginia
+204,bart,2,2,1.0,canadian; jian ghomeshi
+204,pegasus,2,2,1.0,canadian; jian ghomeshi
+205,bart,3,1,0.3333333333333333,darren mcfadden
+205,pegasus,5,3,0.6,james mcfadden; major league soccer; philadelphia union
+206,bart,1,0,0.0,
+206,pegasus,1,0,0.0,
+207,bart,1,0,0.0,
+207,pegasus,1,0,0.0,
+208,bart,2,0,0.0,
+208,pegasus,2,0,0.0,
+209,bart,2,1,0.5,french
+209,pegasus,1,0,0.0,
+210,bart,4,2,0.5,day two; perth
+210,pegasus,4,2,0.5,day three; melbourne
+211,bart,3,0,0.0,
+211,pegasus,1,0,0.0,
+212,bart,1,0,0.0,
+212,pegasus,1,0,0.0,
+213,bart,0,0,0.0,
+213,pegasus,0,0,0.0,
+214,bart,3,1,0.3333333333333333,donald trump
+214,pegasus,2,1,0.5,donald trump
+215,bart,2,0,0.0,
+215,pegasus,2,0,0.0,
+216,bart,0,0,0.0,
+216,pegasus,0,0,0.0,
+217,bart,3,0,0.0,
+217,pegasus,4,0,0.0,
+218,bart,1,0,0.0,
+218,pegasus,1,0,0.0,
+219,bart,5,2,0.4,nadiya hussain; year
+219,pegasus,3,1,0.3333333333333333,nadiya hussain
+220,bart,4,3,0.75,david gilmour; lana del rey; uk
+220,pegasus,4,3,0.75,david gilmour; lana del rey; uk
+221,bart,3,1,0.3333333333333333,the marine conservation society
+221,pegasus,2,1,0.5,the marine conservation society
+222,bart,2,1,0.5,fiveyear
+222,pegasus,1,0,0.0,
+223,bart,0,0,0.0,
+223,pegasus,2,0,0.0,
+224,bart,2,0,0.0,
+224,pegasus,1,0,0.0,
+225,bart,3,1,0.3333333333333333,garissa university college
+225,pegasus,4,2,0.5,garissa university college; last years
+226,bart,4,2,0.5,british; french
+226,pegasus,3,2,0.6666666666666666,british; german
+227,bart,1,0,0.0,
+227,pegasus,1,0,0.0,
+228,bart,0,0,0.0,
+228,pegasus,1,1,1.0,hundreds of years
+229,bart,3,2,0.6666666666666666,dundee united; the age of 69
+229,pegasus,3,2,0.6666666666666666,dundee united; the age of 67
+230,bart,1,1,1.0,aberystwyth royal
+230,pegasus,1,1,1.0,galloway royal infirmary
+231,bart,1,0,0.0,
+231,pegasus,1,0,0.0,
+232,bart,3,2,0.6666666666666666,august; the rio paralympics
+232,pegasus,3,1,0.3333333333333333,the rio 2016 games
+233,bart,3,3,1.0,25 years; ben needham; corfu
+233,pegasus,1,1,1.0,ben needham
+234,bart,1,1,1.0,the british journal of public health
+234,pegasus,1,1,1.0,lancet
+235,bart,2,1,0.5,the crown prosecution service
+235,pegasus,3,2,0.6666666666666666,conservative; the crown prosecution service
+236,bart,1,1,1.0,scottish
+236,pegasus,2,1,0.5,scottish
+237,bart,1,1,1.0,belfast
+237,pegasus,1,1,1.0,belfast
+238,bart,1,1,1.0,west sussex
+238,pegasus,1,1,1.0,west sussex
+239,bart,1,0,0.0,
+239,pegasus,3,2,0.6666666666666666,40 years; 93yearold
+240,bart,3,3,1.0,70yearold; a90; kinross
+240,pegasus,3,3,1.0,81yearold; a90; kinross
+241,bart,1,1,1.0,shoreham
+241,pegasus,1,1,1.0,shoreham
+242,bart,2,2,1.0,philippine; rodrigo duterte
+242,pegasus,2,2,1.0,philippine; rodrigo duterte
+243,bart,4,1,0.25,charlottesville
+243,pegasus,4,2,0.5,islamic state; richmond
+244,bart,0,0,0.0,
+244,pegasus,1,1,1.0,uk
+245,bart,2,1,0.5,tony mowbray
+245,pegasus,2,1,0.5,tony docherty
+246,bart,2,0,0.0,
+246,pegasus,2,1,0.5,bashar alassad
+247,bart,3,1,0.3333333333333333,championship
+247,pegasus,3,2,0.6666666666666666,cardiff citys; championship
+248,bart,1,0,0.0,
+248,pegasus,1,1,1.0,eight years
+249,bart,3,2,0.6666666666666666,asia; friday
+249,pegasus,2,1,0.5,asia
+250,bart,3,2,0.6666666666666666,brazil; dilma rousseff
+250,pegasus,6,3,0.5,brazilian; congress 342; dilma rousseff
+251,bart,3,3,1.0,a million dollars; ghana; rebecca hammah
+251,pegasus,2,2,1.0,cassiel ato hammah; ghana
+252,bart,2,0,0.0,
+252,pegasus,1,0,0.0,
+253,bart,3,3,1.0,40000; donald trump; us
+253,pegasus,4,4,1.0,26000; donald trump; edinburgh; us
+254,bart,3,1,0.3333333333333333,emmanuel macron
+254,pegasus,3,1,0.3333333333333333,emmanuel macrons
+255,bart,3,2,0.6666666666666666,oneyear; plymouth argyle
+255,pegasus,4,3,0.75,ayr united; paul mccallum; twoyear
+256,bart,5,4,0.8,egypt; morocco; the african champions league; wydad casablanca
+256,pegasus,6,5,0.8333333333333334,egypt; morocco; the african champions league; wednesday; wydad casablanca
+257,bart,2,2,1.0,14yearold; oxford
+257,pegasus,2,1,0.5,14yearold
+258,bart,3,2,0.6666666666666666,the foreign offices; world war two
+258,pegasus,2,1,0.5,the national archives
+259,bart,5,4,0.8,brian cooksons; first year; lance armstrong; the international cycling union
+259,pegasus,3,1,0.3333333333333333,lance armstrong
+260,bart,2,1,0.5,colin tizzard
+260,pegasus,6,5,0.8333333333333334,cheltenham gold cup; colin tizzardtrained; haydock; next months; the betfair chase
+261,bart,2,1,0.5,exxon mobil
+261,pegasus,1,0,0.0,
+262,bart,2,1,0.5,indian
+262,pegasus,2,1,0.5,indian
+263,bart,1,1,1.0,the us federal reserve
+263,pegasus,2,2,1.0,the us federal reserve; wednesday
+264,bart,3,2,0.6666666666666666,championship; jack ross
+264,pegasus,2,1,0.5,jack ross
+265,bart,3,1,0.3333333333333333,july
+265,pegasus,1,0,0.0,
+266,bart,1,0,0.0,
+266,pegasus,1,0,0.0,
+267,bart,1,0,0.0,
+267,pegasus,2,1,0.5,the scottish premiership
+268,bart,4,1,0.25,the world cup
+268,pegasus,3,1,0.3333333333333333,the world cup
+269,bart,1,0,0.0,
+269,pegasus,1,0,0.0,
+270,bart,1,0,0.0,
+270,pegasus,2,1,0.5,2020
+271,bart,1,0,0.0,
+271,pegasus,1,0,0.0,
+272,bart,1,0,0.0,
+272,pegasus,2,1,0.5,the confederation of british industry
+273,bart,3,1,0.3333333333333333,legislative council legco
+273,pegasus,2,1,0.5,legislative council
+274,bart,2,1,0.5,emma westbrook
+274,pegasus,2,1,0.5,lisa westbrook
+275,bart,3,2,0.6666666666666666,dave whelan; the football association
+275,pegasus,3,2,0.6666666666666666,dave whelan; the football association
+276,bart,1,1,1.0,gwynedd
+276,pegasus,1,1,1.0,torfaen
+277,bart,2,1,0.5,pacific
+277,pegasus,3,2,0.6666666666666666,the pacific ocean; the south pacific
+278,bart,1,0,0.0,
+278,pegasus,3,2,0.6666666666666666,christians; next months
+279,bart,3,1,0.3333333333333333,the age of 74
+279,pegasus,4,2,0.5,africa programme; bbc
+280,bart,3,2,0.6666666666666666,cornell du preez; neil cochrane
+280,pegasus,3,2,0.6666666666666666,cornell du preez; neil cochrane
+281,bart,3,1,0.3333333333333333,chinese
+281,pegasus,3,2,0.6666666666666666,chinese; the day
+282,bart,3,2,0.6666666666666666,riot; us
+282,pegasus,1,1,1.0,missouri
+283,bart,2,1,0.5,lasith malinga
+283,pegasus,2,1,0.5,lasith malinga
+284,bart,2,1,0.5,bank of england
+284,pegasus,2,1,0.5,this year
+285,bart,3,2,0.6666666666666666,each week this season; mark lawrenson
+285,pegasus,3,2,0.6666666666666666,each week this season; mark lawrenson
+286,bart,5,0,0.0,
+286,pegasus,4,0,0.0,
+287,bart,5,2,0.4,kurdistan workers party; three months
+287,pegasus,7,2,0.2857142857142857,months; the kurdistan workers party
+288,bart,2,0,0.0,
+288,pegasus,2,1,0.5,five city
+289,bart,2,0,0.0,
+289,pegasus,2,0,0.0,
+290,bart,3,0,0.0,
+290,pegasus,0,0,0.0,
+291,bart,1,0,0.0,
+291,pegasus,2,1,0.5,the left bank of paris
+292,bart,1,1,1.0,england
+292,pegasus,2,1,0.5,england
+293,bart,1,1,1.0,cardiff childrens hospital
+293,pegasus,0,0,0.0,
+294,bart,2,2,1.0,the british chambers of commerce; uk
+294,pegasus,2,2,1.0,british chambers of commerce; uk
+295,bart,2,1,0.5,the past 50 years
+295,pegasus,1,1,1.0,the past 50 years
+296,bart,1,1,1.0,wiltshire
+296,pegasus,0,0,0.0,
+297,bart,3,0,0.0,
+297,pegasus,0,0,0.0,
+298,bart,1,0,0.0,
+298,pegasus,2,0,0.0,
+299,bart,3,1,0.3333333333333333,the third year in a row
+299,pegasus,2,0,0.0,
+300,bart,1,1,1.0,jamie roberts
+300,pegasus,4,3,0.75,clermont auvergne; french; jamie roberts
+301,bart,4,2,0.5,salman rushdie; the satanic verses
+301,pegasus,3,1,0.3333333333333333,salman rushdie
+302,bart,2,2,1.0,miesha tate; ronda rousey
+302,pegasus,3,3,1.0,miesha tate; ronda rousey; the ultimate fighting championship
+303,bart,2,1,0.5,the last few weeks
+303,pegasus,3,1,0.3333333333333333,a few weeks
+304,bart,1,0,0.0,
+304,pegasus,0,0,0.0,
+305,bart,1,1,1.0,cumbrian
+305,pegasus,0,0,0.0,
+306,bart,2,0,0.0,
+306,pegasus,2,0,0.0,
+307,bart,3,2,0.6666666666666666,bradford city; coventry city
+307,pegasus,3,2,0.6666666666666666,bradford city; coventry city
+308,bart,2,1,0.5,2008
+308,pegasus,2,1,0.5,the challenge cup
+309,bart,3,1,0.3333333333333333,the serious fraud office
+309,pegasus,3,1,0.3333333333333333,the serious fraud office
+310,bart,2,0,0.0,
+310,pegasus,1,0,0.0,
+311,bart,4,0,0.0,
+311,pegasus,3,0,0.0,
+312,bart,0,0,0.0,
+312,pegasus,0,0,0.0,
+313,bart,5,4,0.8,lee hutchinson; twoyear; tyco; world superbike
+313,pegasus,3,3,1.0,ian hutchinson; next years; tyco
+314,bart,4,1,0.25,huddersfield giants
+314,pegasus,3,1,0.3333333333333333,huddersfield giants
+315,bart,5,2,0.4,2015; churchill downs
+315,pegasus,4,4,1.0,churchill downs; kentucky; louisville; the 144th kentucky derby
+316,bart,4,4,1.0,county ground; keith power; rochdale; swindon town
+316,pegasus,3,3,1.0,bristol rovers; lee power; swindon town
+317,bart,0,0,0.0,
+317,pegasus,1,0,0.0,
+318,bart,4,2,0.5,anil gupta; indian
+318,pegasus,3,2,0.6666666666666666,tata steels; vineet gupta
+319,bart,2,1,0.5,london
+319,pegasus,0,0,0.0,
+320,bart,3,1,0.3333333333333333,frank cushnahan
+320,pegasus,3,2,0.6666666666666666,belfast; frank cushnahan
+321,bart,2,0,0.0,
+321,pegasus,2,0,0.0,
+322,bart,2,1,0.5,the simon wiesenthal center
+322,pegasus,3,1,0.3333333333333333,justice ministry
+323,bart,2,1,0.5,the champions trophy
+323,pegasus,2,1,0.5,the womens world
+324,bart,0,0,0.0,
+324,pegasus,0,0,0.0,
+325,bart,6,2,0.3333333333333333,2017; africa cup of nations
+325,pegasus,3,2,0.6666666666666666,2017; africa cup of nations
+326,bart,3,0,0.0,
+326,pegasus,3,0,0.0,
+327,bart,2,0,0.0,
+327,pegasus,1,0,0.0,
+328,bart,2,1,0.5,the democratic unionist party
+328,pegasus,1,0,0.0,
+329,bart,5,2,0.4,a century; sam procter
+329,pegasus,4,3,0.75,durham at chesterlestreet; luke procters; unbeaten century
+330,bart,3,1,0.3333333333333333,the ministry of defence
+330,pegasus,3,1,0.3333333333333333,the ministry of defence
+331,bart,2,2,1.0,london; the hatton garden
+331,pegasus,1,1,1.0,the hatton garden
+332,bart,2,1,0.5,swirl face
+332,pegasus,2,1,0.5,christopher neil
+333,bart,3,3,1.0,aston villa; gabriel agbonlahor; two weeks
+333,pegasus,4,3,0.75,arsenal; aston villa; gabriel agbonlahor
+334,bart,0,0,0.0,
+334,pegasus,0,0,0.0,
+335,bart,2,1,0.5,12yearold
+335,pegasus,2,1,0.5,12yearold
+336,bart,4,0,0.0,
+336,pegasus,3,0,0.0,
+337,bart,3,3,1.0,elinor horne; team gbs; the rio olympics
+337,pegasus,3,3,1.0,ciara horne; olympic; team sky
+338,bart,4,3,0.75,european indoor championships; month; scotland
+338,pegasus,3,2,0.6666666666666666,four years; scotland
+339,bart,3,0,0.0,
+339,pegasus,5,0,0.0,
+340,bart,3,3,1.0,35; aberdeen; royal concert hall
+340,pegasus,2,2,1.0,aberdeen; royal concert hall
+341,bart,0,0,0.0,
+341,pegasus,0,0,0.0,
+342,bart,1,1,1.0,formula
+342,pegasus,2,2,1.0,formula 1s; next year
+343,bart,4,4,1.0,derby county; northern ireland; paul gascoigne; the age of 55
+343,pegasus,2,2,1.0,bbc radio derbys; john humphrys
+344,bart,2,2,1.0,35; county antrim
+344,pegasus,1,1,1.0,1
+345,bart,1,1,1.0,the metropolitan police
+345,pegasus,1,0,0.0,
+346,bart,3,3,1.0,cardiff city; england; shaun murphy
+346,pegasus,2,2,1.0,cardiff city; danny murphy
+347,bart,5,4,0.8,commonwealth games; olympic; the 2014; usain bolt
+347,pegasus,4,3,0.75,commonwealth games; summer; usain bolt
+348,bart,2,1,0.5,england
+348,pegasus,2,1,0.5,england
+349,bart,4,4,1.0,the new saints; tom ruscoe; twoyear; welsh premier league
+349,pegasus,3,3,1.0,paul ruscoe; the new saints; welsh premier league season
+350,bart,2,0,0.0,
+350,pegasus,1,0,0.0,
+351,bart,5,5,1.0,california; classic; honda; martin laird; northern irelands
+351,pegasus,3,3,1.0,graeme mcdowell; the farmers insurance open; torrey pines
+352,bart,3,1,0.3333333333333333,vernon philander
+352,pegasus,4,2,0.5,vernon philander; winter
+353,bart,0,0,0.0,
+353,pegasus,0,0,0.0,
+354,bart,1,0,0.0,
+354,pegasus,1,0,0.0,
+355,bart,1,1,1.0,flintshire
+355,pegasus,1,1,1.0,flintshire
+356,bart,2,1,0.5,british
+356,pegasus,3,1,0.3333333333333333,british
+357,bart,4,4,1.0,spike lee; sundance film festival; werner herzog; year
+357,pegasus,4,4,1.0,spike lee; sundance film festival; werner herzogs; year
+358,bart,1,0,0.0,
+358,pegasus,2,0,0.0,
+359,bart,1,1,1.0,the isle of skye
+359,pegasus,1,1,1.0,the isle of skye
+360,bart,1,1,1.0,the isle of man
+360,pegasus,1,1,1.0,the isle of man
+361,bart,2,2,1.0,premier league; this season
+361,pegasus,4,4,1.0,bbc sport; premier league; scottish premiership; weekend
+362,bart,3,2,0.6666666666666666,macclesfield town; the national league
+362,pegasus,3,2,0.6666666666666666,macclesfield; the national league
+363,bart,4,2,0.5,the democratic unionist party; theresa may
+363,pegasus,2,1,0.5,the democratic unionist party
+364,bart,2,0,0.0,
+364,pegasus,2,0,0.0,
+365,bart,2,1,0.5,alun wyn phillips
+365,pegasus,2,1,0.5,mike phillips
+366,bart,6,5,0.8333333333333334,1 season; 2016; 2225 february; bbc 5; the circuit de catalunya
+366,pegasus,3,2,0.6666666666666666,2225 february; bbc sport
+367,bart,3,0,0.0,
+367,pegasus,2,0,0.0,
+368,bart,2,1,0.5,muhammadu buhari
+368,pegasus,2,1,0.5,muhammadu buhari
+369,bart,3,1,0.3333333333333333,anna signeul
+369,pegasus,3,1,0.3333333333333333,anna signeul
+370,bart,1,0,0.0,
+370,pegasus,0,0,0.0,
+371,bart,4,0,0.0,
+371,pegasus,2,1,0.5,the next two years
+372,bart,1,1,1.0,flintshire
+372,pegasus,1,1,1.0,flintshire
+373,bart,2,2,1.0,manchester; saturday
+373,pegasus,1,1,1.0,greater manchester
+374,bart,2,1,0.5,joaquin el chapo guzman
+374,pegasus,2,1,0.5,joaquin el chapo guzman
+375,bart,2,1,0.5,borders
+375,pegasus,2,1,0.5,borders
+376,bart,2,0,0.0,
+376,pegasus,1,0,0.0,
+377,bart,1,1,1.0,china
+377,pegasus,1,1,1.0,china
+378,bart,1,1,1.0,nottingham
+378,pegasus,1,1,1.0,nottingham
+379,bart,2,1,0.5,the english defence league
+379,pegasus,3,1,0.3333333333333333,the english defence league
+380,bart,1,1,1.0,grammy awards
+380,pegasus,2,0,0.0,
+381,bart,1,1,1.0,inverness
+381,pegasus,1,1,1.0,inverness
+382,bart,2,0,0.0,
+382,pegasus,3,1,0.3333333333333333,14yearold
+383,bart,1,0,0.0,
+383,pegasus,0,0,0.0,
+384,bart,2,0,0.0,
+384,pegasus,2,0,0.0,
+385,bart,4,3,0.75,alex pekalski; oxford united; united
+385,pegasus,4,3,0.75,halmstads bk; oxford united; tomas pekalski
+386,bart,2,1,0.5,south africas
+386,pegasus,2,1,0.5,south africas
+387,bart,3,1,0.3333333333333333,nick robinson
+387,pegasus,0,0,0.0,
+388,bart,0,0,0.0,
+388,pegasus,0,0,0.0,
+389,bart,3,1,0.3333333333333333,joe biden
+389,pegasus,4,2,0.5,joe biden; later this week
+390,bart,4,2,0.5,gerard deulofeu; spain
+390,pegasus,4,2,0.5,gerard deulofeu; spain
+391,bart,2,1,0.5,a year
+391,pegasus,1,0,0.0,
+392,bart,5,1,0.2,bradford citys
+392,pegasus,5,1,0.2,rio ferdinand
+393,bart,1,1,1.0,the battle of waterloo
+393,pegasus,1,1,1.0,the battle of waterloo
+394,bart,3,2,0.6666666666666666,newcastle falcons; premiership
+394,pegasus,3,1,0.3333333333333333,kingsholm
+395,bart,7,1,0.14285714285714285,xv
+395,pegasus,6,0,0.0,
+396,bart,2,0,0.0,
+396,pegasus,2,0,0.0,
+397,bart,1,0,0.0,
+397,pegasus,1,0,0.0,
+398,bart,1,0,0.0,
+398,pegasus,1,0,0.0,
+399,bart,1,0,0.0,
+399,pegasus,3,1,0.3333333333333333,last year
+400,bart,4,3,0.75,alex salmond; asghar rizvi; scotland
+400,pegasus,3,2,0.6666666666666666,alex salmond; mohammad asghar
+401,bart,2,2,1.0,derby; the high court
+401,pegasus,1,0,0.0,
+402,bart,4,2,0.5,10 years ago; mosque
+402,pegasus,3,1,0.3333333333333333,10 years
+403,bart,2,0,0.0,
+403,pegasus,4,3,0.75,2016; slovakia; the last 16
+404,bart,0,0,0.0,
+404,pegasus,0,0,0.0,
+405,bart,6,1,0.16666666666666666,philadelphia
+405,pegasus,6,2,0.3333333333333333,philadelphia; republicans
+406,bart,3,2,0.6666666666666666,1bn; cardiff university
+406,pegasus,2,1,0.5,cardiff university
+407,bart,3,0,0.0,
+407,pegasus,2,0,0.0,
+408,bart,2,2,1.0,ellen johnson sirleaf; liberian
+408,pegasus,2,2,1.0,ellen johnson sirleaf; liberian
+409,bart,3,1,0.3333333333333333,storm desmond
+409,pegasus,1,0,0.0,
+410,bart,1,1,1.0,guernsey
+410,pegasus,2,2,1.0,guernsey; smart
+411,bart,4,2,0.5,10000; 6000
+411,pegasus,3,1,0.3333333333333333,22000
+412,bart,1,1,1.0,the 2020 tokyo olympics
+412,pegasus,1,1,1.0,the 2020 tokyo olympics
+413,bart,1,0,0.0,
+413,pegasus,2,1,0.5,scot
+414,bart,4,1,0.25,kalinda panjabi
+414,pegasus,2,1,0.5,alicia panjabi
+415,bart,1,0,0.0,
+415,pegasus,2,1,0.5,a fullyear
+416,bart,3,3,1.0,education; england; nicky morgan
+416,pegasus,3,3,1.0,education; england; nicky morgan
+417,bart,1,1,1.0,galloway council
+417,pegasus,2,2,1.0,highland council; the borders railway
+418,bart,2,2,1.0,baltimore; us
+418,pegasus,3,3,1.0,cleveland; november 2012; us
+419,bart,2,1,0.5,the bafta awards
+419,pegasus,3,2,0.6666666666666666,baftas; sunday
+420,bart,0,0,0.0,
+420,pegasus,1,0,0.0,
+421,bart,2,2,1.0,neil warnock; queens park rangers
+421,pegasus,2,1,0.5,neil warnock
+422,bart,3,1,0.3333333333333333,supreme court
+422,pegasus,2,0,0.0,
+423,bart,5,2,0.4,150m; the asian development bank
+423,pegasus,5,3,0.6,11bn; 750; the asian development bank
+424,bart,4,2,0.5,dave bristow; national crime agency
+424,pegasus,3,2,0.6666666666666666,constable keith bristow; national crime agency
+425,bart,1,0,0.0,
+425,pegasus,1,0,0.0,
+426,bart,3,1,0.3333333333333333,tuesday
+426,pegasus,3,0,0.0,
+427,bart,2,0,0.0,
+427,pegasus,3,1,0.3333333333333333,lloegr wedi cael eu bod yn y galon nad oedd yn
+428,bart,2,1,0.5,the european court of human rights
+428,pegasus,1,1,1.0,the european court of human rights
+429,bart,1,0,0.0,
+429,pegasus,1,1,1.0,ecuador
+430,bart,2,0,0.0,
+430,pegasus,1,0,0.0,
+431,bart,2,1,0.5,more than 200 years ago
+431,pegasus,1,0,0.0,
+432,bart,0,0,0.0,
+432,pegasus,1,1,1.0,the day
+433,bart,2,2,1.0,england; the department for education
+433,pegasus,2,2,1.0,every day; uk
+434,bart,3,2,0.6666666666666666,the nigg energy park; the north sea
+434,pegasus,2,2,1.0,the cromarty firth; the nigg energy park
+435,bart,2,0,0.0,
+435,pegasus,2,0,0.0,
+436,bart,1,1,1.0,aberdeenshire
+436,pegasus,1,0,0.0,
+437,bart,1,1,1.0,a royal commission
+437,pegasus,3,1,0.3333333333333333,a royal commission
+438,bart,3,2,0.6666666666666666,cardiff blues; danny wilson
+438,pegasus,3,2,0.6666666666666666,cardiff blues; danny wilson
+439,bart,1,0,0.0,
+439,pegasus,1,1,1.0,two years
+440,bart,3,1,0.3333333333333333,uk
+440,pegasus,3,1,0.3333333333333333,uk
+441,bart,2,2,1.0,20yearold; gwynedd
+441,pegasus,2,2,1.0,22yearold; gwynedd
+442,bart,2,1,0.5,stephen crabb
+442,pegasus,3,2,0.6666666666666666,stephen crabb; welsh
+443,bart,3,3,1.0,british; great britain; may
+443,pegasus,2,2,1.0,european; great britain
+444,bart,3,2,0.6666666666666666,arlene foster; the democratic unionist party
+444,pegasus,4,2,0.5,arlene foster; the european union
+445,bart,3,1,0.3333333333333333,the ulster bank
+445,pegasus,3,1,0.3333333333333333,bank of ireland
+446,bart,2,2,1.0,newport gwent dragons; will grigg
+446,pegasus,1,1,1.0,will grigg
+447,bart,1,1,1.0,dundee
+447,pegasus,1,1,1.0,dundee snp
+448,bart,2,0,0.0,
+448,pegasus,2,0,0.0,
+449,bart,4,1,0.25,the next three years
+449,pegasus,2,0,0.0,
+450,bart,2,2,1.0,christmas; england
+450,pegasus,3,3,1.0,ae; christmas; england
+451,bart,1,0,0.0,
+451,pegasus,1,0,0.0,
+452,bart,4,0,0.0,
+452,pegasus,2,2,1.0,londonderry; the democratic unionist partys
+453,bart,1,0,0.0,
+453,pegasus,1,0,0.0,
+454,bart,2,1,0.5,last weeks
+454,pegasus,2,1,0.5,last weekends
+455,bart,3,0,0.0,
+455,pegasus,2,0,0.0,
+456,bart,0,0,0.0,
+456,pegasus,1,1,1.0,more than two years
+457,bart,3,2,0.6666666666666666,jonathan buckley; the bbc national short story award
+457,pegasus,4,3,0.75,hilary mantel; jonathan buckley; mark haddon
+458,bart,2,0,0.0,
+458,pegasus,2,0,0.0,
+459,bart,2,2,1.0,henry pyrgos; twoyear
+459,pegasus,4,3,0.75,glasgow warriors; henry pyrgos; twoyear
+460,bart,4,0,0.0,
+460,pegasus,4,0,0.0,
+461,bart,2,1,0.5,the welsh governments
+461,pegasus,1,0,0.0,
+462,bart,2,1,0.5,scottish
+462,pegasus,1,0,0.0,
+463,bart,2,0,0.0,
+463,pegasus,0,0,0.0,
+464,bart,3,0,0.0,
+464,pegasus,3,0,0.0,
+465,bart,1,1,1.0,graffiti
+465,pegasus,1,0,0.0,
+466,bart,0,0,0.0,
+466,pegasus,0,0,0.0,
+467,bart,1,0,0.0,
+467,pegasus,1,0,0.0,
+468,bart,2,2,1.0,rory mcilroy; the rio olympics
+468,pegasus,2,2,1.0,rory mcilroy; the rio olympics
+469,bart,3,2,0.6666666666666666,ashraf ghani; two years
+469,pegasus,3,2,0.6666666666666666,ashraf ghani; less than two years
+470,bart,4,1,0.25,last month
+470,pegasus,4,1,0.25,the bastille day
+471,bart,2,2,1.0,england; wales
+471,pegasus,0,0,0.0,
+472,bart,1,1,1.0,newcastle
+472,pegasus,1,1,1.0,newcastle
+473,bart,3,2,0.6666666666666666,lee webb; leyton
+473,pegasus,2,2,1.0,danny webb; leyton
+474,bart,3,2,0.6666666666666666,england; wales
+474,pegasus,1,0,0.0,
+475,bart,1,0,0.0,
+475,pegasus,1,0,0.0,
+476,bart,1,1,1.0,aberdeenshire
+476,pegasus,2,2,1.0,dumfries; galloway
+477,bart,2,1,0.5,algerian
+477,pegasus,2,1,0.5,algerian
+478,bart,4,3,0.75,alfreton town; the season; wednesday
+478,pegasus,4,3,0.75,alfreton town; defender david artell; saturday
+479,bart,3,2,0.6666666666666666,more than a decade; ohio
+479,pegasus,2,2,1.0,about a decade; ohio
+480,bart,3,1,0.3333333333333333,next weeks
+480,pegasus,3,1,0.3333333333333333,next weeks
+481,bart,4,1,0.25,wales cricket board
+481,pegasus,4,1,0.25,wales cricket board
+482,bart,2,1,0.5,theresa may
+482,pegasus,1,0,0.0,
+483,bart,3,1,0.3333333333333333,23 june
+483,pegasus,2,0,0.0,
+484,bart,2,0,0.0,
+484,pegasus,2,1,0.5,the national trust
+485,bart,3,1,0.3333333333333333,months
+485,pegasus,2,0,0.0,
+486,bart,2,0,0.0,
+486,pegasus,2,0,0.0,
+487,bart,3,2,0.6666666666666666,emirates stadium; the premier league
+487,pegasus,3,2,0.6666666666666666,emirates stadium; premier league
+488,bart,3,1,0.3333333333333333,macquarie group
+488,pegasus,3,2,0.6666666666666666,australian; macquarie group
+489,bart,3,1,0.3333333333333333,villa park
+489,pegasus,3,1,0.3333333333333333,aston villas
+490,bart,2,0,0.0,
+490,pegasus,2,0,0.0,
+491,bart,3,3,1.0,novak; the atp world tour finals; tomas berdych
+491,pegasus,3,3,1.0,novak; the last four; tomas berdych
+492,bart,3,0,0.0,
+492,pegasus,4,0,0.0,
+493,bart,1,1,1.0,the rest of the year
+493,pegasus,0,0,0.0,
+494,bart,1,1,1.0,denbighshire
+494,pegasus,1,1,1.0,denbighshire
+495,bart,3,0,0.0,
+495,pegasus,3,0,0.0,
+496,bart,5,3,0.6,pro12; tom watson; twoyear
+496,pegasus,3,1,0.3333333333333333,anthony watson
+497,bart,1,1,1.0,derbyshire
+497,pegasus,1,1,1.0,northamptonshire
+498,bart,2,0,0.0,
+498,pegasus,2,1,0.5,the motion picture association of america
+499,bart,2,2,1.0,mel b; weekend
+499,pegasus,2,2,1.0,mel b; weekend

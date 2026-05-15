@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering
+\caption{Automatic evaluation results on XSum.}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & R-1 & R-2 & R-L & TF-IDF & Fact. & Ent. Hall. \\
+\hline
+bart & 0.4469 & 0.2188 & 0.3671 & 0.1934 & 0.3611 & 0.4712 \\
+pegasus & 0.4681 & 0.2420 & 0.3922 & 0.1804 & 0.3526 & 0.4752 \\
+\hline
+\end{tabular}
+\end{table}
+
+In this run, pegasus achieved the highest ROUGE-L score, while bart achieved the highest factuality score. The entity hallucination rate reports the proportion of generated named entities that were not found in the source document.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/rouge_comparison.png}
+\caption{ROUGE comparison across summarization models.}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/factuality_comparison.png}
+\caption{Factuality comparison across summarization models.}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/entity_hallucination_comparison.png}
+\caption{Entity hallucination rate comparison.}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/rouge_vs_factuality_scatter.png}
+\caption{ROUGE-L versus factuality score for individual samples.}
+\end{figure}

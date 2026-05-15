@@ -1,0 +1,24 @@
+{
+  "bart": {
+    "model_name": "facebook/bart-large-xsum",
+    "method": "real_transformer_generation",
+    "real_transformer_generation": true,
+    "fallback_used": false,
+    "error": "",
+    "generated_count": 500,
+    "elapsed_seconds": 299.57,
+    "device": "cuda",
+    "torch_dtype": "float16"
+  },
+  "pegasus": {
+    "model_name": "google/pegasus-xsum",
+    "method": "real_transformer_generation",
+    "real_transformer_generation": true,
+    "fallback_used": false,
+    "error": "",
+    "generated_count": 500,
+    "elapsed_seconds": 330.92,
+    "device": "cuda",
+    "torch_dtype": "float16"
+  }
+}
